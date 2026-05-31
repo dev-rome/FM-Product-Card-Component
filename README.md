@@ -32,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add your Frontend Mentor solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add your live site URL here](https://your-live-site-url.com)
+- Solution URL: [Frontend Mentor solution](https://splendid-dango-170a70.netlify.app/)
+- Live Site URL: [Live site](https://splendid-dango-170a70.netlify.app/)
 
 ## My process
 
