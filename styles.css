@@ -1,0 +1,160 @@
+@font-face {
+  font-family: "Montserrat";
+  src: url(./fonts/montserrat/Montserrat-Medium.ttf);
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url(./fonts/montserrat/Montserrat-Bold.ttf);
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fraunces";
+  src: url(./fonts/fraunces/Fraunces_72pt-Bold.ttf);
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  background-color: hsl(30, 38%, 92%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.875rem;
+}
+
+.card {
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 8px;
+  max-width: 600px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.card__image img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.card__content,
+.card__content-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.card__content {
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.card__content-details {
+  gap: 1.5rem;
+}
+
+.card__content-category {
+  font-size: 0.75rem;
+  color: hsl(228, 12%, 48%);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+}
+
+h1 {
+  font-family: "Fraunces", serif;
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.card__content-description {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: hsl(228, 12%, 48%);
+  line-height: 1.5;
+}
+
+.card__price {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.card__price p {
+  font-family: "Fraunces", serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: hsl(158, 36%, 37%);
+}
+
+.card__price s {
+  font-size: 0.813rem;
+  font-weight: 500;
+  color: hsl(228, 12%, 48%);
+}
+
+.card__btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  background-color: hsl(158, 36%, 37%);
+  color: hsl(0, 0%, 100%);
+  border: none;
+  border-radius: 8px;
+  padding: 1rem 2rem;
+  transition: background-color 0.25s ease;
+}
+
+.card__btn:focus-visible {
+  outline: 2px solid hsl(158, 42%, 18%);
+  outline-offset: 2px;
+}
+
+@media (min-width: 48rem) {
+  .card {
+    display: flex;
+  }
+
+  .card__image,
+  .card__content {
+    flex: 1 1 50%;
+    min-width: 0;
+  }
+
+  h1 {
+    max-width: 200px;
+  }
+}
+
+@media (hover: hover) {
+  .card__btn:hover {
+    background-color: hsl(158, 42%, 18%);
+    cursor: pointer;
+  }
+}
